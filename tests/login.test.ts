@@ -29,3 +29,13 @@ test('rejects an invalid password', async t => {
     await secureAreaPage.expectNotVisible();
     await loginPage.dismissInvalidPasswordMessageIfPresent();
 });
+
+test('rejects empty username and password', async t => {
+    const ui = new UiActions(t);
+    const loginPage = new LoginPage(ui);
+    const secureAreaPage = new SecureAreaPage(ui);
+
+    await loginPage.login('', '');
+    await loginPage.expectLoginPageVisible();
+    await secureAreaPage.expectNotVisible();
+});
