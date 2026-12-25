@@ -1,0 +1,21 @@
+{
+  "name": "testcafetypescript-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:login": "testcafe chrome tests/login.test.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "testcafe": "^3.0.1",
+    "typescript": "^7.1.2"
+  },
+  "overrides": {
+    "testcafe-hammerhead": "31.7.10"
+  }
+}
