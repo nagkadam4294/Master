@@ -14,8 +14,12 @@ export class LoginPage {
     constructor(private readonly ui: UiActions) {}
 
     async login(username: string, password: string): Promise<void> {
-        await this.ui.typeText(this.usernameInput, username);
-        await this.ui.typeText(this.passwordInput, password, true);
+        if (username !== '') {
+            await this.ui.typeText(this.usernameInput, username);
+        }
+        if (password !== '') {
+            await this.ui.typeText(this.passwordInput, password, true);
+        }
         await this.ui.click(this.submitButton);
     }
 
