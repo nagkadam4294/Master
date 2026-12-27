@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test:login": "testcafe chrome tests/login.test.ts",
+    "test:saucedemo": "testcafe \"chrome --incognito --disable-features=PasswordLeakDetection --disable-save-password-bubble\" tests/sauceDemo.cart.test.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

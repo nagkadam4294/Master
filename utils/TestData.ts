@@ -4,4 +4,15 @@ export class TestData {
         password: 'SuperSecretPassword!',
         invalidPassword: 'WrongPassword!'
     };
+
+    static readonly sauceDemo = {
+        username: 'standard_user',
+        password: 'secret_sauce',
+        products: [
+            'Sauce Labs Backpack',
+            'Sauce Labs Bike Light',
+            'Sauce Labs Bolt T-Shirt',
+            'Sauce Labs Fleece Jacket'
+        ]
+    };
 }

@@ -22,6 +22,10 @@ export class UiActions {
         await this.t.expect(selector.exists).notOk(message);
     }
 
+    async expectCount(selector: TestSelector, count: number, message: string): Promise<void> {
+        await this.t.expect(selector.count).eql(count, message);
+    }
+
     async expectTextContains(selector: TestSelector, text: string, message: string): Promise<void> {
         await this.t.expect(selector.innerText).contains(text, message);
     }
